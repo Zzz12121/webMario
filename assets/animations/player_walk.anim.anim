@@ -1,0 +1,43 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "player_walk.anim",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.06666666666666667,
+  "sample": 60,
+  "speed": 0.9,
+  "wrapMode": 2,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "015cdca1-f4a6-418d-aa67-d3f59028f212"
+            }
+          },
+          {
+            "frame": 0.016666666666666666,
+            "value": {
+              "__uuid__": "694de520-2e9a-492a-a38d-ff565c7898c0"
+            }
+          },
+          {
+            "frame": 0.03333333333333333,
+            "value": {
+              "__uuid__": "c6b7e09a-42d2-4eca-b130-63a90a9f9450"
+            }
+          },
+          {
+            "frame": 0.05,
+            "value": {
+              "__uuid__": "015cdca1-f4a6-418d-aa67-d3f59028f212"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "events": []
+}

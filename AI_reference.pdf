@@ -1,0 +1,122 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2093 >>
+stream
+BT
+/F1 12 Tf
+72 760 Td
+14 TL
+(AI Reference) Tj
+T*
+() Tj
+T*
+(Course Assignment: Software Studio Assignment 02 - Web Mario) Tj
+T*
+(Project: Cocos Creator 2.4.8 Web Mario) Tj
+T*
+(Date: 2026-05-22) Tj
+T*
+() Tj
+T*
+(AI tool used:) Tj
+T*
+(OpenAI Codex coding assistant.) Tj
+T*
+() Tj
+T*
+(Scope of assistance:) Tj
+T*
+(1. Read the assignment requirements and existing project structure.) Tj
+T*
+(2. Rebuilt the project around a clean Cocos Creator scene entry.) Tj
+T*
+(3. Implemented the main game in assets/scripts/GameManager.ts.) Tj
+T*
+(4. Added menu, level select, gameplay, game over, and clear flow.) Tj
+T*
+(5. Added player movement, double jump, manual collision, lives, pit respawn,) Tj
+T*
+(   enemy damage rules, power-up/power-down behavior, fixed-pole flag slide,) Tj
+T*
+(   question blocks animated with items_10 to items_13, coin/mushroom/trap) Tj
+T*
+(   rewards, score, timer, sprite-frame animation, background drawing, and) Tj
+T*
+(   audio playback.) Tj
+T*
+(6. Added a local top-5 leaderboard saved through browser localStorage.) Tj
+T*
+(7. Replaced obsolete controller scripts with empty compatibility components so) Tj
+T*
+(   old meta UUIDs remain valid but stale gameplay code does not compile/run.) Tj
+T*
+(8. Updated README and play/build instructions.) Tj
+T*
+() Tj
+T*
+(Files primarily generated or revised with AI assistance:) Tj
+T*
+(- assets/scripts/GameManager.ts) Tj
+T*
+(- assets/scripts/PlayerController.ts) Tj
+T*
+(- assets/scripts/EnemyController.ts) Tj
+T*
+(- assets/scripts/QuestionBlock.ts) Tj
+T*
+(- assets/scripts/MushroomController.ts) Tj
+T*
+(- assets/scripts/CameraFollow.ts) Tj
+T*
+(- assets/scripts/LoadSceneButton.ts) Tj
+T*
+(- assets/scenes/GameScene.fire.fire) Tj
+T*
+(- assets/scenes/MenuScene.fire.fire) Tj
+T*
+(- assets/scenes/LevelScene.fire.fire) Tj
+T*
+(- settings/builder.json) Tj
+T*
+(- README.md) Tj
+T*
+(- HOW_TO_PLAY.md) Tj
+T*
+() Tj
+T*
+(Notes:) Tj
+T*
+(The submitted source project is intended to be opened and rebuilt in Cocos) Tj
+T*
+(Creator 2.4.8. Generated build output should be recreated from the current) Tj
+T*
+(source before deployment or web hosting.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000317 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2462
+%%EOF

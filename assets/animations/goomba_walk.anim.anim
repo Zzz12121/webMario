@@ -1,0 +1,37 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "goomba_walk.anim",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.4166666666666667,
+  "sample": 60,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "7f75f36b-bc26-4bf5-9918-410bab8b46c3"
+            }
+          },
+          {
+            "frame": 0.2,
+            "value": {
+              "__uuid__": "1639fdbe-b9e5-4e8a-adb5-2fa2eac39c80"
+            }
+          },
+          {
+            "frame": 0.4,
+            "value": {
+              "__uuid__": "7f75f36b-bc26-4bf5-9918-410bab8b46c3"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "events": []
+}
